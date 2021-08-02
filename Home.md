@@ -4,6 +4,8 @@ The idea is that you run the App, make a friendly name for the AP you are curren
 
 Should work for testing MESH Wifi setups as well.
 
+Program can be run in Traybay and will pop-up when new AP is detected.
+
 Only tested with Win 10 x64
 
 Cheers,
